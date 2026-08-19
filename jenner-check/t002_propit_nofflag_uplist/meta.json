@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_propit_nofflag_uplist",
+  "source_file": "PropIt.sas",
+  "source_blob_sha": "2ec21db4578d0717d51a713d9f74f95e590d3171",
+  "source_commit": "e575d427a21344da23e2d5ce7dfa2c634b84a147",
+  "notes": "Caller for the %PropIt macro (byte-identical copy of PropIt.sas inlined above) using the macro author's own second documented example call (var=orgtxt, exlow=, addlow=, fflag=, uplist=hiv|hcv) from the header comment -- exercises the else-if UpList-only branch, distinct from t001's FFlag=Y branch. Mock ORGTXT free-text rows fabricated for this bundle since the repo ships no data files. Same PRXCHANGE \\U/\\L case-conversion finding as t001 reproduces here too; pinned as-is."
+}

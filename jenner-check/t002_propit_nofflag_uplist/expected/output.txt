@@ -1,0 +1,8 @@
+                             PropIt.sas: propcased ORGTXT with FFlag blank, UpList=hiv|hcv
+
+                                    orgtxt                                                 orgtxt_Prop
+staphylococcus aureus in the wound culture  \Us\Ltaphylococcus \Ua\Lureus in the \Uw\Lound \Uc\Lulture
+escherichia coli over the threshold         \Ue\Lscherichia \Uc\Loli over the \Ut\Lhreshold
+hiv and hcv coinfection noted               \Uh\Liv and \Uh\Lcv \Uc\Loinfection \Un\Loted
+klebsiella pneumoniae at baseline           \Uk\Llebsiella \Up\Lneumoniae at \Ub\Laseline
+
