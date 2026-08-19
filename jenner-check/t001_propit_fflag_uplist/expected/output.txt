@@ -1,0 +1,10 @@
+                               PropIt.sas: propcased ORGTXT with FFlag=Y, UpList=hiv|hcv
+
+                                     orgtxt                                                  orgtxt_Prop
+staphylococcus aureus found after surgery    \us\ltaphylococcus \Ua\Lureus found after \Us\Lurgery
+escherichia coli but not out of range        \ue\lscherichia \Uc\Loli \Ub\Lut \Un\Lot out of \Ur\Lange
+hiv and hcv coinfection noted                \uh\liv and \Uh\Lcv \Uc\Loinfection \Un\Loted
+klebsiella pneumoniae over the threshold     \uk\llebsiella \Up\Lneumoniae over the \Ut\Lhreshold
+mycobacterium tuberculosis at baseline       \um\lycobacterium \Ut\Luberculosis at \Ub\Laseline
+pseudomonas aeruginosa in the wound culture  \up\lseudomonas \Ua\Leruginosa in the \Uw\Lound \Uc\Lulture
+
